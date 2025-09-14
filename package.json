@@ -53,7 +53,7 @@
     "constructs": "10.3.2",
     "pagefind": "^1.1.0",
     "sst": "^2.49.3",
-    "vite": "^4.4.11",
+    "vite": "^5.4.20",
     "write-yaml-file": "^5.0.0"
   },
   "packageManager": "yarn@1.22.22"
