@@ -28,7 +28,7 @@
     "@auth/core": "^0.18.6",
     "@biscuit-auth/biscuit-wasm": "^0.4.0",
     "@solid-primitives/pagination": "^0.2.8",
-    "astro": "4.16.18",
+    "astro": "5.15.9",
     "astro-pagefind": "^1.4.0",
     "astro-sst": "^2.40.3",
     "auth-astro": "^4.1.1",
